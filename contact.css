@@ -235,3 +235,30 @@ textarea { min-height: 145px; line-height: 1.7; }
     color: #86efac;
     margin-top: 18px;
 }
+
+.rgpd-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 16px 0 20px 0;
+  font-size: 0.85rem;
+  color: #94a3b8; /* Gris clair adapté au fond sombre */
+  line-height: 1.4;
+}
+
+.rgpd-container input[type="checkbox"] {
+  margin-top: 3px;
+  accent-color: #4f7df3; /* Même bleu que votre bouton Envoyer */
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.rgpd-container a {
+  color: #60a5fa;
+  text-decoration: underline;
+}
+
+.rgpd-container a:hover {
+  color: #93c5fd;
+}
