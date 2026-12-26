@@ -6,8 +6,8 @@
     --text:     #c9d1e0;
     --text-dim: #6b7894;
     --border:   rgba(255,255,255,0.07);
-    --mono:     'Space Mono', monospace;
-    --sans:     'Inter', sans-serif;
+    --mono:      'Space Mono', monospace;
+    --sans:      "JetBrains Mono", monospace;
 }
 
 html { scroll-behavior: smooth; }
@@ -51,6 +51,7 @@ body {
     gap: 40px;
     align-items: start;
     margin-bottom: 52px;
+    width: 125%;
 }
 
 @media (max-width: 720px) {
@@ -90,6 +91,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 14px;
+    width: 400px;
 }
 
 .project-title {
@@ -199,7 +201,93 @@ body {
     background: var(--accent);
     opacity: 0.7;
 }
+.viewport { height: 100%; overflow: hidden; }
 
+.track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slide { flex: 0 0 100%; height: 100%; }
+.slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.slider {
+  position: relative;
+  width: min(100%, 900px);
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #1e1f22;
+  border: 1px solid #3a3b40;
+  outline: none;
+}
+.viewport { height: 100%; overflow: hidden; }
+
+.track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slide { flex: 0 0 100%; height: 100%; }
+.slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* ---------- Barre du bas ---------- */
+.bar {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 96px;
+  padding: 0 24px 18px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  color: #f2f2f2;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0));
+}
+
+.caption { flex: 1; margin: 0; font-size: 17px; }
+
+/* Points */
+.dots {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+.dots button {
+  width: 5px; height: 5px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #8b8d94;
+  cursor: pointer;
+}
+.dots button.on { background: #fff; }
+
+/* Flèches + compteur */
+.nav { flex: 1; display: flex; align-items: center; justify-content: flex-end; gap: 0px; }
+.nav span { font-size: 11px; min-width: 3.2em; text-align: center; }
+
+.nav button {
+  width: 22px; height: 22px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #d6d6d6;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.35);
+  color: #fff;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.nav button:hover { background: rgba(255, 255, 255, 0.18); }
+
+.dots button:focus-visible,
+.nav button:focus-visible { outline: 2px solid #3574f0; outline-offset: 3px; }
 /* ══ TAGS ══ */
 .tag {
     display: inline-flex;

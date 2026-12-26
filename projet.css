@@ -6,8 +6,8 @@
     --text:     #c9d1e0;
     --text-dim: #6b7894;
     --border:   rgba(255,255,255,0.07);
-    --mono:     'Space Mono', monospace;
-    --sans:     'Inter', sans-serif;
+    --mono:      'Space Mono', monospace;
+    --sans:      "JetBrains Mono", monospace;
 }
 
 
@@ -100,11 +100,11 @@ body {
 }
 
 .img1{
-    background: url("/img/image_prj1.png");
+    background: url("img/Chatbot/img1.png");
     background-size: cover;
 }
 .img2{
-    background: url("/img/image_prj2.png");
+    background: url("img/Eurekapp/img1.png");
     background-size: cover;
 }
 .img3{
@@ -112,17 +112,18 @@ body {
     background-size: cover;
 }
 .img4{
-    background: url("/img/image_prj4.png");
+    background: url("img/Poste-Linux/img1.png");
     background-size: cover;
+    background-position: 100% 90%;
 }
 .img5{
-    background: url("/img/image_prj5.png");
+    background: url("img/Alien-Bit/img1.png");
     background-size: cover;
     background-size: 120%;
     background-position: 110% 80%;
 }
 .img6{
-    background: url("/img/image_prj6.jpg");
+    background: url("img/Steganographie/img1.jpg");
     background-size: cover;
 }
 

@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="img/pfp.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projets</title>
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
@@ -39,8 +40,23 @@
   </a>
  
   <div class="project-hero">
-    <div class="project-thumb img6 image"></div>
- 
+    <div class="slider" id="slider" tabindex="0" aria-label="Galerie d’images">
+    <div class="viewport">
+      <div class="track" id="track"></div>
+    </div>
+
+    <div class="bar">
+      <p class="caption" id="caption"></p>
+      <div class="dots" id="dots"></div>
+      <div class="nav">
+        <button id="prev" aria-label="Image précédente">←</button>
+        <span id="count"></span>
+        <button id="next" aria-label="Image suivante">→</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="JS/slider.js?id=6"></script>
     <div class="project-info">
       <div class="project-title">Stéganographie d'image en Python</div>
       <div class="project-short-desc">
@@ -53,7 +69,7 @@
         </span>
       </div>
   
-      <a href="#" class="source-btn" target="_blank">
+      <a href="https://github.com/PacomeBr/Steganographie.git" class="source-btn" target="_blank">
         <i class="fa-brands fa-github"></i>
         Code source
         <i class="fa-solid fa-arrow-up-right-from-square"></i>
@@ -81,9 +97,7 @@
       <div class="footer-col-name">Pacôme Bray</div>
       <div class="footer-col-role">étudiant en BUT informatique</div>
       <p class="footer-col-desc">
-        Étudiant en première année de BUT Informatique à l’IUT 2 de Grenoble, passionné d’informatique 
-        depuis l’enfance grâce aux jeux vidéo.Je suis passé d’utilisateur à créateur par curiosité, 
-        en cherchant à comprendre le fonctionnement des programmes et des technologies du quotidien.
+        Étudiant en BUT Informatique à l’IUT 2 de Grenoble. Réalisation d'applications : conception, developpement, validation.
       </p>
     </div>
     <div>
@@ -105,7 +119,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <div class="footer-copy">© 2025 <span>Pacôme Bray</span></div>
+    <div class="footer-copy">© 2027 <span>Pacôme Bray</span></div>
   </div>
 </footer>  
  

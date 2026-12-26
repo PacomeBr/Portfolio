@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="img/pfp.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projets</title>
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
@@ -36,48 +37,66 @@
     <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     Retour
   </a>
- 
   <div class="project-hero">
-    <div class="project-thumb img2 image"></div>
- 
+    <div class="slider" id="slider" tabindex="0" aria-label="Galerie d’images">
+    <div class="viewport">
+      <div class="track" id="track"></div>
+    </div>
+
+    <div class="bar">
+      <p class="caption" id="caption"></p>
+      <div class="dots" id="dots"></div>
+      <div class="nav">
+        <button id="prev" aria-label="Image précédente">←</button>
+        <span id="count"></span>
+        <button id="next" aria-label="Image suivante">→</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="JS/slider.js?id=2"></script>
     <div class="project-info">
-      <div class="project-title">Site web Sopra Steria</div>
+      <div class="project-title">Eurekapp </div>
       <div class="project-short-desc">
-        Site web offre de stage Sopra Steria.
+        Application d’organisation de concours d’inventions.
       </div>
       <div class="project-tool-label">outils</div>
       <div class="project-tags">
-        <span class="tag tag-html">
-          <i class="fa-brands fa-html5"></i> HTML
+        <span class="tag tag-java">
+          <i class="fa-brands fa-java"></i> Java
         </span>
-        <span class="tag tag-css">
-          <i class="fa-brands fa-css3-alt"></i> CSS
+        <span class="tag tag-java">
+          <i class="fa-solid fa-code"></i> FXML
         </span>
       </div>
   
-      <a href="#" class="source-btn" target="_blank">
+      <a href="https://github.com/Nat-mhry/Eurekapp.git" class="source-btn" target="_blank">
         <i class="fa-brands fa-github"></i>
         Code source
         <i class="fa-solid fa-arrow-up-right-from-square"></i>
       </a>
     </div>
-  </div>
+    </div>
  
   <div class="project-section">
     <div class="section-heading">description</div>
-    <p class="section-text">Site web présentant les différents secteurs d’activité de l’entreprise, les opportunités de carrière, les engagements environnementaux ainsi qu’un espace dédié aux élèves de 3ème cherchant un stage. Réalisé par une équipe de cinq étudiants sur une période de trois mois en parallèle des cours, ce projet devait intégrer les enjeux liés à la transition numérique et à la transition écologique.</p>
+    <p class="section-text">Application de gestion deconcours d'inventions réalisé dans le cadre d'un projet
+       académique avec une équipe de cinq personnes. Eurekapp vise à simplifier l’organisation de concours d’inventeurs réunissant participants, jury et public autour d’innovations technologiques.
+Elle centralise les outils essentiels à leur gestion : calendrier, budget, matériel et ressources humaines, au sein d’une interface unique.
+Elle permet également de suivre les concours passés et à venir, de consulter des bilans et de faciliter la prise de décision des organisateurs. </p>
   </div>
  
   <div class="project-section">
     <div class="section-heading">Travail personnel</div>
-    <p class="section-text">Je me suis occupé de créer le header et le footer ainsi qu'une pageen respectant les normes de conception et les exigences du projet.</p>
+    <p class="section-text">Mon rôle était de concevoir les maquettes de l'application ainsi que la modélisation de la structure de l'application. Dans la phase de code mon rôle était développer les interfaces de création d'un concours ainsi qu'une partie du tableau de bord.</p>
   </div>
  
   <div class="project-section">
     <div class="section-heading">Compétence</div>
     <div class="competence-list">
-      <div class="competence-item">Identifier les besoins métiers des clients et des utilisateurs</div>
+      <div class="competence-item">Développer des applications   informatiques simples</div>
       <div class="competence-item">Identifier ses aptitudes pour travailler dans une équipe</div>
+      <div class="competence-item">Identifier les besoins métiers des clients et des utilisateurs</div>
     </div>
   </div>
  
@@ -89,9 +108,7 @@
       <div class="footer-col-name">Pacôme Bray</div>
       <div class="footer-col-role">étudiant en BUT informatique</div>
       <p class="footer-col-desc">
-        Étudiant en première année de BUT Informatique à l’IUT 2 de Grenoble, passionné d’informatique 
-        depuis l’enfance grâce aux jeux vidéo.Je suis passé d’utilisateur à créateur par curiosité, 
-        en cherchant à comprendre le fonctionnement des programmes et des technologies du quotidien.
+        Étudiant en BUT Informatique à l’IUT 2 de Grenoble. Réalisation d'applications : conception, developpement, validation.
       </p>
     </div>
     <div>
@@ -113,8 +130,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <div class="footer-copy">© 2025 <span>Pacôme Bray</span></div>
+    <div class="footer-copy">© 2027 <span>Pacôme Bray</span></div>
   </div>
-</footer>  
- 
+</footer>   
 </body>
